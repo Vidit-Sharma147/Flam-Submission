@@ -549,9 +549,7 @@ Troubleshooting
 - If commands like `no_such_command_12345` appear in test output, they are intentionally used in tests to validate failure handling.
 - If you see DB migration issues, remove `queuectl.db` to let the code recreate schema (safe for development only).
 
-Contact / next steps
-- If you'd like any of the optional improvements (Prometheus client integration, richer dashboard UI, server-side paging, CSV export, retention policies), tell me which and I'll implement it next.
 
 ---
-Small-team note: this project is structured to be easy to extend. The key files mentioned above (Main, QueueManager, DatabaseManager, Worker, DashboardServer) are the most important places to change behavior.
+Note:This project is structured to be easy to extend. The key files mentioned above (Main, QueueManager, DatabaseManager, Worker, DashboardServer) are the most important places to change behavior.
 
