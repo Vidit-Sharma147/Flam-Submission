@@ -1,0 +1,7 @@
+Worker daemon running (pid=12688) listening on port 57858
+hello from job1
+Job job-timeout timed out after 3s, terminating process.
+Job job-timeout timed out after 3s, terminating process.
+Job job-timeout timed out after 3s, terminating process.
+Received stop command, shutting down workers...
+Worker daemon exiting

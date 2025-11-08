@@ -1,0 +1,5 @@
+{
+    "command":  "echo quick-success",
+    "id":  "demo-quick-success",
+    "max_retries":  1
+}

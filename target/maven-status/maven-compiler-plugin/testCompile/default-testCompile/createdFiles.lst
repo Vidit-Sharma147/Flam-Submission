@@ -1,0 +1,3 @@
+com\example\queuectl\IntegrationFailedVisibilityTest.class
+com\example\queuectl\IntegrationTimeoutTest.class
+com\example\queuectl\IntegrationE2ETest.class

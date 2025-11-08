@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.queuectl.IntegrationFailedVisibilityTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.057 s -- in com.example.queuectl.IntegrationFailedVisibilityTest

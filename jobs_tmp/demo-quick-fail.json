@@ -1,0 +1,5 @@
+{
+    "command":  "no_such_command_12345",
+    "id":  "demo-quick-fail",
+    "max_retries":  2
+}

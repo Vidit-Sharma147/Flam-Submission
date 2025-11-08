@@ -1,0 +1,6 @@
+{
+    "command":  "echo scheduled",
+    "available_at":  "2025-11-08T06:11:26.852Z",
+    "id":  "demo-quick-sched",
+    "max_retries":  1
+}

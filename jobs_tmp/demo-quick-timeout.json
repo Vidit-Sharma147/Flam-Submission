@@ -1,0 +1,6 @@
+{
+    "command":  "powershell -Command \"Start-Sleep -s 5; Write-Output \\\"slept\\\"; exit 0\"",
+    "timeout_seconds":  1,
+    "id":  "demo-quick-timeout",
+    "max_retries":  1
+}
